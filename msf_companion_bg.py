@@ -26,7 +26,7 @@ except ImportError:
     SCREENSHOT_AVAILABLE = False
 
 # ─── CONFIG ──────────────────────────────────────────────────────────────────
-BOT_TOKEN = "MTQ4NTY0NDU0NzIxMTEzMzA0OQ.G97FVd._flaz_41Aid7aYo-n7x_dAFKtouCLt1aqxIAsc"
+BOT_TOKEN = "MTQ4NTY0NDU0NzIxMTEzMzA0OQ.GEKnku.yhRchuVN8LJSbBv9U2L5_gK7oM34euDOpoomTg"
 NOTIFY_CHANNEL = 1371162075812073743  # your real channel ID
 
 LOG_FILE = r"C:\Users\Public\WindowsNetHelper.log"
